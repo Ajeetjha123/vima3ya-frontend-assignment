@@ -1,0 +1,65 @@
+.viewer-wrapper {
+  flex: 1;
+  position: relative;
+  overflow: hidden;
+}
+
+.canvas-mount {
+  width: 100%;
+  height: 100%;
+}
+
+.canvas-mount canvas {
+  display: block;
+}
+
+.loading-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  background: #0d1117;
+  z-index: 10;
+}
+
+.loading-text {
+  font-size: 0.85rem;
+  color: #8b949e;
+  letter-spacing: 0.03em;
+}
+
+.progress-track {
+  width: 200px;
+  height: 4px;
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #1f6feb, #58a6ff);
+  border-radius: 999px;
+  transition: width 0.2s ease;
+}
+
+.error-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: #0d1117;
+  color: #f85149;
+  z-index: 10;
+}
+
+.error-overlay small {
+  color: #8b949e;
+  font-size: 0.78rem;
+}
